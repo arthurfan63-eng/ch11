@@ -21,14 +21,15 @@ public class Elevator {
 
     travelled = travelled+ current-floor;
     current = floor;
+    return true;
     }else{
     travelled = travelled- current+ floor;
     current = floor;
+    return true;
     }
     }else{
     return false;
     }
-    return false;
     }
 
     
