@@ -32,16 +32,16 @@ public class Hero {
     
     
     public boolean isDefeated(){
-	if(Hp <=0){
-		return true;
+	if(Hp >0){
+		return false;
 	}
-	return false;
+	return true;
     }
     
     public boolean attack(Hero target){
 		
 		
-	if(target.isDefeated()){
+	if(target.isDefeated() || Hp <=0 || target == this){
 		
 	return false;
 	}
@@ -57,11 +57,13 @@ public class Hero {
 	}
     }
         public void heal(int amount){
+	if (Hp <0){
 	Hp = Hp + amount;
-	if(Hp<=maxHp){
+	if(Hp>=maxHp){
 		Hp = maxHp;
 	}
     }
+}
     
 
     
@@ -70,6 +72,8 @@ public String toString() {
     return ""+name+" [HP "+Hp+"/"+maxHp+"]";
 }
     return ""+name+" [Defeated]";
+}
+
 }
 
 }
