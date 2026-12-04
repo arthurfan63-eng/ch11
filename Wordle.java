@@ -33,9 +33,14 @@ public class Wordle {
     public String guess(String word){
 	for(int i =0;i<5;i++){
 	String temp = word.substring(i,i);
-	if (temp.equals(name)){
-	map.substring
+	if (name.substring(i,i).contains(temp){
+	map.substring(i,i) = "Y"
 	}
+	if (temp.equals(name.substring(i,i))){
+	map.substring(i,i) = "G"
+	}
+	System.out.println(map);
+	map = "-----"
 	}
     }
     
